@@ -1,0 +1,49 @@
+Running the Project:
+Compile the Project:
+
+Find the pom.xml file in the project directory.
+Run mvn clean install to compile everything.
+Set Up AWS:
+
+Start an AWS lab and update the credentials file.
+To update the credentials file write code ~/.aws/credentials and paste the aws.detals
+
+Execution:
+
+Go to the target folder.
+Run AWS-1.0-SNAPSHOT-jar-with-dependencies.jar with your input files, output file names, ratio, and termination parameters.
+Before you go and run this instraction make shore that all the running process are close 
+to cheke that go to the aws where u get the credentials there is a button in top left of the page
+click on it and go to the EC2 and check if there any instances are running
+
+How it Works:
+When you run the project:
+
+Bucket Creation:
+
+A special storage area (S3 bucket) is created to store important files.
+Manager and Local Setup:
+
+A main "manager" and a "local" system are set up.
+The manager gets tasks and assigns them to workers.
+Task Distribution:
+
+The manager divides tasks among worker systems.
+Review Processing:
+
+Workers process the tasks assigned to them.
+Result Collection:
+
+The manager collects all the results and organizes them neatly.
+It then creates output files with the results.
+Job Completion:
+
+The local system is notified when everything is done.
+It reads the results and creates HTML files.
+Our Experiment:
+AMI: ami-00e95a9222311e8ed
+Instance Types:
+Worker: T2 Large
+Manager: T2 Medium
+Total Tasks (n): 70
+Completion Time: 31 minute in total to finish all the fils 
